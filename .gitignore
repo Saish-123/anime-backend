@@ -32,8 +32,6 @@ Thumbs.db
 *.swp
 
 # Large data files (regenerate via scraper)
-src/index.json
-src/filler.json
 src/relations_cache.json
 progress.json
 afl_slugs.json
