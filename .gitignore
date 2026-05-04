@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+scraper.log
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Build output
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Large data files (regenerate via scraper)
+src/index.json
+src/filler.json
+src/relations_cache.json
+progress.json
+afl_slugs.json
+
+# PM2
+.pm2/

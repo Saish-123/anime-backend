@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: animeiq-backend
+    env: node
+    region: singapore  # closest to India
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/index.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+    autoDeploy: true
